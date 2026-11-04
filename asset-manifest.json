@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/bg-probabilities/static/css/main.a14fa779.css",
-    "main.js": "/bg-probabilities/static/js/main.6111b174.js",
+    "main.js": "/bg-probabilities/static/js/main.5873e506.js",
     "index.html": "/bg-probabilities/index.html",
     "main.a14fa779.css.map": "/bg-probabilities/static/css/main.a14fa779.css.map",
-    "main.6111b174.js.map": "/bg-probabilities/static/js/main.6111b174.js.map"
+    "main.5873e506.js.map": "/bg-probabilities/static/js/main.5873e506.js.map"
   },
   "entrypoints": [
     "static/css/main.a14fa779.css",
-    "static/js/main.6111b174.js"
+    "static/js/main.5873e506.js"
   ]
 }
